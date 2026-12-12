@@ -1,0 +1,7 @@
+fca00525d81779063d4a52b2c2ce2228cf3d0945ec99c4fb27c2a3ca48d2e594  urgency_pass1_FROZEN.csv
+2166f0c43f256f34e10604ae15c19fd3ff06491434acad11704597b851bfe913  urgency_pass1_FROZEN.xlsx
+Frozen at 2026-12-11T21:29:02Z (received from DD 2026-12-11 21:28 UTC), before any reference lists were consulted.
+bfc653b37e9d09ddd65c5bba56bb2f7810550296e9ed2ef0e8867319631f9ce3  adequacy_criteria_PREDECLARED.md
+d3938a73245cccfab81c46a35c6f812a36760f4666a72050dfebe9b30afc0593  urgency_pass2_reference.csv
+Pass 2 + criteria recorded 2026-12-11T21:32:54Z
+Note: urgency_pass1_investigator.csv is a byte-identical copy of urgency_pass1_FROZEN.csv (same SHA-256 as above).

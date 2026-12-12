@@ -1,0 +1,15 @@
+finding_code,finding,tier,reason
+10_consolidation,Consolidation,critical,Bc fluid or pus could spread the infection into the bloodstream which can escalate quickly
+11_bacterial_pneumonialobar_pneum,Bacterial / lobar pneumonia,critical,Bc infection can spread into the bloodstream by spreading thru the lungs and entering the capillaries
+12_atelectasis,Atelectasis,routine,Shallow breaths are concerning but not life-threatening as long as it is monitored and treated accordingly
+13_lesion,Lung lesion,routine,General symptom that requires further testing to determine the route cause
+24_pneumothorax,Pneumothorax,time-sensitive,"Air is not being inhaled and exhaled properly which can cause brain damage, should be soon but can likely wait a few hours depending on severity"
+28_pleural_effusion,Pleural effusion,critical,"If fluid is restricting heart function, then this is critical to ensure the heart continues to work properly."
+2_airspace_opacity,Airspace opacity,routine,Will require furthing testing to determine severity
+3_edema,Pulmonary edema,critical,"Oxygen is being prevented from entering the bloodstream which can cause brain damage, should be seen right away to prevent further damage"
+34_cardiomediastinal_abnormality,Cardiomediastinal abnormality,unknown,Severity depends on the specifications of the abnormality found
+41_cardiomegaly,Cardiomegaly,routine,"further testing required to determine reasoning for symptom, can wait a few days for further analysis"
+58_fracture,Fracture (rib/spine group),routine,"Bone break is non-life threatening, can wait a few days"
+68_fracture,Fracture (shoulder group),routine,"Bone break is non-life threatening, can wait a few days"
+78_support_device_hardware,"Support device / hardware (tubes, lines, pacemakers)",unknown,n/a as this just indicates the presence of a device
+105_pleural_other,Pleural - other,routine,needs further testing to determine the cause of abnormalities in the pleura (lung lining)
