@@ -1,0 +1,9 @@
+tier,quantity,expected (from counts)),computed,match
+routine,n_reads,10.0,10.0,True
+routine,accuracy,0.8,0.8,True
+routine,sensitivity,0.75,0.75,True
+routine,specificity,0.8333333333333334,0.8333333333333334,True
+critical,n_reads,10.0,10.0,True
+critical,accuracy,0.6,0.6,True
+critical,sensitivity,0.4,0.4,True
+critical,specificity,0.8,0.8,True

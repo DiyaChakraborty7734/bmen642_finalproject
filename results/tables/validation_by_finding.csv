@@ -1,0 +1,7 @@
+finding,tier,reference_tier,status,agree,levels_apart
+Bacterial / lobar pneumonia,critical,routine,documented-conditional,False,2
+Lung lesion,routine,routine,documented-by-analogy,True,0
+Pneumothorax,time-sensitive,time-sensitive,contested,True,0
+Pulmonary edema,critical,time-sensitive,documented,False,1
+Fracture (rib/spine group),routine,time-sensitive,contested,False,1
+Fracture (shoulder group),routine,time-sensitive,documented,False,1

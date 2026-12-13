@@ -1,0 +1,15 @@
+pathology,reads,positive_cases
+105_pleural_other,20960,0
+10_consolidation,20960,8
+11_bacterial_pneumonialobar_pneum,20960,4
+12_atelectasis,20960,28
+13_lesion,20960,0
+24_pneumothorax,20960,1
+28_pleural_effusion,20960,13
+2_airspace_opacity,20960,53
+34_cardiomediastinal_abnormality,20960,55
+3_edema,20960,2
+41_cardiomegaly,20960,24
+58_fracture,20960,6
+68_fracture,20960,0
+78_support_device_hardware,20960,57

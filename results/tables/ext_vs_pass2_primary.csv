@@ -1,0 +1,4 @@
+tier,n_findings (Pass 2),n_positive_cases (Pass 2),sensitivity (Pass 2),specificity (Pass 2),n_findings (extended),n_positive_cases (extended),sensitivity (extended),specificity (extended)
+critical,,,,,1,1,0.36538461538461536,0.9977998852114023
+routine,2.0,4.0,0.4623655913978494,0.976513532335919,4,113,0.6422983544645265,0.9337529113129039
+time-sensitive,4.0,9.0,0.4750462107208872,0.9689432046002954,7,29,0.5630559916274201,0.9693941674895897

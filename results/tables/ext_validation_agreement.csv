@@ -1,0 +1,2 @@
+n_compared,n_exact_agree,exact_agreement,cohen_kappa,n_two_level_disagreements,exact agreement >= 0.80,kappa >= 0.61,no two-level disagreement
+11,2,0.18181818181818182,-0.07608695652173925,1,False,False,False

@@ -1,0 +1,275 @@
+[
+  {
+    "activity": "01 prepare data",
+    "ended_at_utc": "2026-12-12T22:18:29+00:00",
+    "agent": "investigator (notebook execution)",
+    "software": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0"
+    },
+    "used": {
+      "raw_reads": {
+        "path": "data/raw/data_public.txt.gz",
+        "sha256": "dc510cb01da6d1eaf00f12d73d987867a6985381b5abe0446eeda4ed3e52f0a9"
+      }
+    },
+    "parameters": {
+      "scope_findings": [
+        "10_consolidation",
+        "11_bacterial_pneumonialobar_pneum",
+        "12_atelectasis",
+        "13_lesion",
+        "24_pneumothorax",
+        "28_pleural_effusion",
+        "2_airspace_opacity",
+        "3_edema",
+        "34_cardiomediastinal_abnormality",
+        "41_cardiomegaly",
+        "58_fracture",
+        "68_fracture",
+        "78_support_device_hardware",
+        "105_pleural_other"
+      ],
+      "ground_truth": "gt_binary_simple_all",
+      "excluded": [
+        "ground-truth panel reads",
+        "warm-up rounds",
+        "out-of-scope findings"
+      ],
+      "call_threshold": 0.5,
+      "hidden_subquestions": "probability 0 -> no"
+    },
+    "generated": {
+      "data/processed/reads_in_scope.csv.gz": "69bbcf6686e99960955d6fc5d295d6eb10541781a90c7d89f8e21c77ca14f2b6",
+      "results/tables/positive_cases_per_finding.csv": "062d48f524d11d6f15b913055a0c9a72b8d3465483f58d0927000bc24b8ca3c6"
+    }
+  },
+  {
+    "activity": "02 verification",
+    "ended_at_utc": "2026-12-12T22:20:31+00:00",
+    "agent": "investigator (notebook execution)",
+    "software": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0"
+    },
+    "used": {
+      "tests": {
+        "path": "tests/test_pipeline.py",
+        "sha256": "e4afb1fa3d975c177dc173627bcf005606f008af0b8c6e7d63c89da251c588a2"
+      },
+      "pipeline": {
+        "path": "src/urgency_pipeline.py",
+        "sha256": "935b269a4c7cedf36f0a223da1b42633771d3b021b6902bc51d6420742a22c34"
+      }
+    },
+    "parameters": {
+      "oracle": "A3 Q9 Obligation 3 controlled dataset, hand-calculated",
+      "pytest_returncode": 0
+    },
+    "generated": {
+      "results/tables/verification_oracle.csv": "3233d69e4d42ad4f301b031c84b6c6bd06f582178bf46f38caf2a5709969a1d1"
+    }
+  },
+  {
+    "activity": "03 operational validation",
+    "ended_at_utc": "2026-12-12T22:23:20+00:00",
+    "agent": "investigator (notebook execution)",
+    "software": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0"
+    },
+    "used": {
+      "investigator_tiers": {
+        "path": "mappings/urgency_pass1_investigator.csv",
+        "sha256": "fca00525d81779063d4a52b2c2ce2228cf3d0945ec99c4fb27c2a3ca48d2e594"
+      },
+      "reference_tiers": {
+        "path": "mappings/urgency_pass2_reference.csv",
+        "sha256": "d3938a73245cccfab81c46a35c6f812a36760f4666a72050dfebe9b30afc0593"
+      },
+      "criteria": {
+        "path": "mappings/adequacy_criteria_PREDECLARED.md",
+        "sha256": "bfc653b37e9d09ddd65c5bba56bb2f7810550296e9ed2ef0e8867319631f9ce3"
+      }
+    },
+    "parameters": {
+      "criteria": {
+        "exact_agreement_min": 0.8,
+        "kappa_min": 0.61,
+        "two_level_disagreements_max": 0
+      }
+    },
+    "generated": {
+      "results/tables/validation_agreement.csv": "917ea03f9ce016752f8383a83ebf2aef34be5d43a3d2f5535fbf147415031049",
+      "results/tables/validation_by_finding.csv": "01ec143d9d2cd90a5660b11903badfdaa65388a55498aaf8e58d270ec0abc8da",
+      "results/figures/fig_validation_confusion.png": "1214b528a5fb2b00da2c47d4f0c7e32f93538e7b355569c5bb2efb2fb83c0e06"
+    }
+  },
+  {
+    "activity": "04 primary response and sensitivity analysis",
+    "ended_at_utc": "2026-12-12T22:24:30+00:00",
+    "agent": "investigator (notebook execution)",
+    "software": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0"
+    },
+    "used": {
+      "processed_reads": {
+        "path": "data/processed/reads_in_scope.csv.gz",
+        "sha256": "69bbcf6686e99960955d6fc5d295d6eb10541781a90c7d89f8e21c77ca14f2b6"
+      },
+      "reference_tiers": {
+        "path": "mappings/urgency_pass2_reference.csv",
+        "sha256": "d3938a73245cccfab81c46a35c6f812a36760f4666a72050dfebe9b30afc0593"
+      },
+      "investigator_tiers": {
+        "path": "mappings/urgency_pass1_investigator.csv",
+        "sha256": "fca00525d81779063d4a52b2c2ce2228cf3d0945ec99c4fb27c2a3ca48d2e594"
+      }
+    },
+    "parameters": {
+      "primary_tiers": "reference (Pass 2)",
+      "bootstrap": {
+        "n_boot": 1000,
+        "cluster": "patient_id",
+        "seed": 642
+      },
+      "threshold_check": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "sensitivity_analysis": {
+        "factor": "share of (X-ray, finding) units moved between time-sensitive and routine",
+        "range": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45,
+          0.5
+        ],
+        "n_reps": 500,
+        "seed": 642
+      }
+    },
+    "generated": {
+      "results/tables/primary_by_tier.csv": "4d117f54137b3a457c485878e348787909b28dedc321c5e7ce2ea651bdc210f3",
+      "results/tables/primary_bootstrap_ci.csv": "2eaafc92d179284b7ac64c7616a32863d6d702956dd03baea651bf5206f5d3c4",
+      "results/tables/primary_by_tier_and_ai.csv": "a03bcc9d7e683ebb9b8bb5e143579ac3e8eefeef0a9c464d4a395ed4a6d8f0b6",
+      "results/tables/threshold_check.csv": "392540e8f5d5a05cfdbe36db863eaf930421012721554ee139218067f54759c3",
+      "results/tables/primary_by_tier_investigator.csv": "185958d16c3897727f10f41df32d355f1762fbeb441f13bc9497da4653d99ec2",
+      "results/tables/sensitivity_summary_sensgap.csv": "242c464a0ccb52f95ee32a68b12d37a2b8775f097d755fecd15f2d0bd4f0109f",
+      "results/tables/sensitivity_summary_specgap.csv": "f16af2e32d1fdaa39d9304935b757dbd874277d710b64ec4f7c81a9f4ab16e50",
+      "results/figures/fig_primary_by_tier.png": "223d64f68db415de76cb07a81e9eb02a32bff81c35e9768fe91e66b7b9a506bc",
+      "results/figures/fig_sensitivity_sweep.png": "8c8b90fc3c6fc8031ec5b412e4df67ab4aaff9adda6988b4a0c7448221a109c8",
+      "results/tables/primary_by_tier_and_ch.csv": "ceb9b2f82184a66b04732d87e44f88e046e2765a6bd393fad082bf1651882530"
+    }
+  },
+  {
+    "activity": "05 extended reference check",
+    "ended_at_utc": "2026-12-12T23:48:49+00:00",
+    "agent": "investigator (notebook execution)",
+    "software": {
+      "python": "3.13.18",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0"
+    },
+    "used": {
+      "processed_reads": {
+        "path": "data/processed/reads_in_scope.csv.gz",
+        "sha256": "69bbcf6686e99960955d6fc5d295d6eb10541781a90c7d89f8e21c77ca14f2b6"
+      },
+      "investigator_tiers": {
+        "path": "mappings/urgency_pass1_investigator.csv",
+        "sha256": "fca00525d81779063d4a52b2c2ce2228cf3d0945ec99c4fb27c2a3ca48d2e594"
+      },
+      "extended_reference_tiers": {
+        "path": "mappings/urgency_pass2_extended_reference.csv",
+        "sha256": "63807586a60a36e70f86146a937a3e013b901c385411973719f6c2cdce38b5dc"
+      },
+      "extended_rule": {
+        "path": "mappings/extended_reference_rule.md",
+        "sha256": "e7fe45d9d3bd540f92c9f7b81f2ea0ecfa149f946dfe37a2ec9b87d0c1504b26"
+      },
+      "criteria": {
+        "path": "mappings/adequacy_criteria_PREDECLARED.md",
+        "sha256": "bfc653b37e9d09ddd65c5bba56bb2f7810550296e9ed2ef0e8867319631f9ce3"
+      },
+      "pass2_primary_result": {
+        "path": "results/tables/primary_by_tier.csv",
+        "sha256": "4d117f54137b3a457c485878e348787909b28dedc321c5e7ce2ea651bdc210f3"
+      }
+    },
+    "parameters": {
+      "crosswalk": {
+        "critical": "critical",
+        "urgent": "time-sensitive",
+        "nonurgent / clinically relevant / non-clinically relevant": "routine"
+      },
+      "combine": "majority of sources naming the finding; tie -> Pass 2 tier kept",
+      "criteria": {
+        "exact_agreement_min": 0.8,
+        "kappa_min": 0.61,
+        "two_level_disagreements_max": 0
+      },
+      "bootstrap": {
+        "n_boot": 1000,
+        "cluster": "patient_id",
+        "seed": 642
+      },
+      "sensitivity_analysis": {
+        "range": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45,
+          0.5
+        ],
+        "n_reps": 500,
+        "seed": 642
+      }
+    },
+    "generated": {
+      "results/tables/ext_validation_agreement.csv": "b111c7b73a724e6c894740d703b7339581789fafd6623bc5926bb25d3282c922",
+      "results/tables/ext_validation_by_finding.csv": "5631cf221e1f2d72ee30b8137f4fb28eec0ed559d44979f9ec65b54349b370e5",
+      "results/figures/fig_ext_validation_confusion.png": "0bafb68ec2c97bbc4fc1a4b7fe9da38cf810a4893353d5ff6bf50ea4af835321",
+      "results/tables/ext_primary_by_tier.csv": "cde736c3cf17c9f07ef251ea9fb9a9033aa812727ea97aeb387864d5e7cc4e15",
+      "results/tables/ext_primary_bootstrap_ci.csv": "b529527e68388431cc146df33a1a83a458bd868f9a2122cf938632f2d51e18a5",
+      "results/tables/ext_vs_pass2_primary.csv": "f843998f88cc7ae6da381eff626a3a20e52f65bb69ac151b72f791a77bfc7d4f",
+      "results/tables/ext_sensitivity_summary_sensgap.csv": "92cc552fc7ca0f1e6c5d605823610972a68d4cae8c9e705001868eb362f580ac",
+      "results/tables/ext_sensitivity_summary_specgap.csv": "d98e96c4a13e941004bcc8118c59ee9cb1cc6ff7468a918f3f32b8ffb96cdb24",
+      "results/figures/fig_ext_sensitivity_sweep.png": "aa4e6bcabfab7f38971051cb66cb1a75e3bcc776620bce8bc25d73eab79148aa"
+    }
+  }
+]
