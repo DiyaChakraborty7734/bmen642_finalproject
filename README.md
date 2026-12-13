@@ -69,6 +69,8 @@ The primary response uses the **reference** tiers; Pass 1 is the response under 
 | sensitivity factor | share of (X-ray, finding) units moved between time-sensitive and routine | `reassignment_sweep` |
 | factor range | 0-50 %, step 5 %, 500 repetitions, seed 642 | notebook 04 |
 | material-change rule | supported: 95% band excludes 0; conditional: band includes 0 with <5% reversals; unstable: direction reverses in >=5% of runs | notebook 04 |
+| secondary strata | AI prediction shown (`with_ai`); clinical history shown (`with_ch`) | notebook 04 (`primary_by_tier_and_ai.csv`, `primary_by_tier_and_ch.csv`) |
+
 
 ## Environment
 Python 3.13.5, pandas 3.0, numpy 2.5, scikit-learn 1.10, matplotlib 3.11 (development run);
