@@ -1,15 +1,15 @@
 finding_code,finding,pass2_tier,annarumma_label,annarumma_level,nam_label,nam_level,schalekamp_label,schalekamp_level,sridharan2026_label,sridharan2026_level,extended_tier,status,change_vs_pass2,match
-10_consolidation,Consolidation,,consolidation,urgent,consolidation,urgent,air space consolidation,urgent,consolidation,urgent,time-sensitive,all 4 agree,new,direct in all four
+10_consolidation,Consolidation,,airspace opacification/consolidation,urgent,consolidation,urgent,air space consolidation,urgent,consolidation,urgent,time-sensitive,all 4 agree,new,direct in all four
 11_bacterial_pneumonialobar_pneum,Bacterial / lobar pneumonia,routine,,,,,,,,,routine,single source,,not named in sources 9-13
-12_atelectasis,Atelectasis,,atelectasis,nonurgent,linear atelectasis,nonurgent,atelectasis,urgent,atelectasis,nonurgent,routine,majority (3 of 4),new,direct; sources disagree (Schalekamp urgent)
+12_atelectasis,Atelectasis,,,,linear atelectasis,nonurgent,atelectasis,urgent,atelectasis,nonurgent,routine,majority (2 of 3),new,direct; Annarumma not used (its 'collapse' label is a more specific finding); Schalekamp urgent
 13_lesion,Lung lesion,routine,parenchymal lesion,urgent,nodule/mass,urgent,mass or nodule,urgent,nodules,urgent,time-sensitive,majority (4 of 5),changed,by analogy (lesion is broader)
 24_pneumothorax,Pneumothorax,time-sensitive,pneumothorax,critical,pneumothorax,critical,pneumothorax,critical,pneumothorax,critical,critical,majority (4 of 5),changed,direct in all four
-28_pleural_effusion,Pleural effusion,,pleural effusion,urgent,pleural effusion,urgent,pleural effusion,urgent,pleural effusion,urgent,time-sensitive,all 4 agree,new,direct in all four
-2_airspace_opacity,Airspace opacity,,,,,,,,,,,no-reference,,not named (ground-glass / interstitial labels are different findings)
+28_pleural_effusion,Pleural effusion,,pleural effusion/abnormality,urgent,pleural effusion,urgent,pleural effusion,urgent,pleural effusion,urgent,time-sensitive,all 4 agree,new,direct in all four
+2_airspace_opacity,Airspace opacity,,airspace opacification/consolidation,urgent,,,,,,,time-sensitive,single source,new,direct (Annarumma combined label)
 3_edema,Pulmonary edema,time-sensitive,,,,,,,,,time-sensitive,single source,,not named in sources 9-13
 34_cardiomediastinal_abnormality,Cardiomediastinal abnormality,,,,,,,,,,,no-reference,,not named (only specific subtypes such as widened mediastinum)
 41_cardiomegaly,Cardiomegaly,,cardiomegaly,nonurgent,,,cardiomegaly,clinically relevant,cardiomegaly,urgent,routine,majority (2 of 3),new,direct; Nam deliberately leaves it unassigned; Sridharan 2026 urgent
-58_fracture,Fracture (rib/spine group),time-sensitive,rib fracture,urgent,,,bone lesions/rib fractures,urgent,,,time-sensitive,all 3 agree,,direct for rib
-68_fracture,Fracture (shoulder group),time-sensitive,clavicle fracture,urgent,,,,,,,time-sensitive,both agree,,by analogy (shoulder group vs clavicle)
-78_support_device_hardware,Support device / hardware,,,,,,medical devices,non-clinically relevant,,,routine,single source,new,direct for presence (malpositioned device is a separate critical label)
-105_pleural_other,Pleural - other,,pleural abnormality,urgent,,,,,,,time-sensitive,single source,new,by analogy
+58_fracture,Fracture (rib/spine group),time-sensitive,bone lesion/abnormality,urgent,,,bone lesions/rib fractures,urgent,,,time-sensitive,all 3 agree,,direct for rib (Schalekamp); by analogy for Annarumma bone label
+68_fracture,Fracture (shoulder group),time-sensitive,bone lesion/abnormality,urgent,,,bone lesions/rib fractures,urgent,,,time-sensitive,all 3 agree,,by analogy (bone labels of Annarumma and Schalekamp)
+78_support_device_hardware,Support device / hardware,,medical device,nonurgent,,,medical devices,non-clinically relevant,,,routine,both agree,new,direct for presence (malpositioned device is a separate critical label)
+105_pleural_other,Pleural - other,,pleural effusion/abnormality,urgent,,,,,,,time-sensitive,single source,new,direct (Annarumma combined pleural label)
