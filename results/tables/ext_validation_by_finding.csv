@@ -1,13 +1,14 @@
 finding,tier,extended_tier,status,agree,levels_apart
 Consolidation,critical,time-sensitive,all 4 agree,False,1.0
 Bacterial / lobar pneumonia,critical,routine,single source,False,2.0
-Atelectasis,routine,routine,majority (3 of 4),True,0.0
+Atelectasis,routine,routine,majority (2 of 3),True,0.0
 Lung lesion,routine,time-sensitive,majority (4 of 5),False,1.0
 Pneumothorax,time-sensitive,critical,majority (4 of 5),False,1.0
 Pleural effusion,critical,time-sensitive,all 4 agree,False,1.0
+Airspace opacity,routine,time-sensitive,single source,False,1.0
 Pulmonary edema,critical,time-sensitive,single source,False,1.0
 Cardiomegaly,routine,routine,majority (2 of 3),True,0.0
 Fracture (rib/spine group),routine,time-sensitive,all 3 agree,False,1.0
-Fracture (shoulder group),routine,time-sensitive,both agree,False,1.0
-"Support device / hardware (tubes, lines, pacemakers)",unknown,routine,single source,False,
+Fracture (shoulder group),routine,time-sensitive,all 3 agree,False,1.0
+"Support device / hardware (tubes, lines, pacemakers)",unknown,routine,both agree,False,
 Pleural - other,routine,time-sensitive,single source,False,1.0

@@ -189,7 +189,7 @@
   },
   {
     "activity": "05 extended reference check",
-    "ended_at_utc": "2026-12-12T23:48:49+00:00",
+    "ended_at_utc": "2026-12-15T19:09:48+00:00",
     "agent": "investigator (notebook execution)",
     "software": {
       "python": "3.13.18",
@@ -210,7 +210,7 @@
       },
       "extended_reference_tiers": {
         "path": "mappings/urgency_pass2_extended_reference.csv",
-        "sha256": "63807586a60a36e70f86146a937a3e013b901c385411973719f6c2cdce38b5dc"
+        "sha256": "ed6a64d5654768cf1283950f22ae39ea6a1e0052aa7f78e3c688fa2b02de03b3"
       },
       "extended_rule": {
         "path": "mappings/extended_reference_rule.md",
@@ -261,15 +261,15 @@
       }
     },
     "generated": {
-      "results/tables/ext_validation_agreement.csv": "b111c7b73a724e6c894740d703b7339581789fafd6623bc5926bb25d3282c922",
-      "results/tables/ext_validation_by_finding.csv": "5631cf221e1f2d72ee30b8137f4fb28eec0ed559d44979f9ec65b54349b370e5",
-      "results/figures/fig_ext_validation_confusion.png": "0bafb68ec2c97bbc4fc1a4b7fe9da38cf810a4893353d5ff6bf50ea4af835321",
-      "results/tables/ext_primary_by_tier.csv": "cde736c3cf17c9f07ef251ea9fb9a9033aa812727ea97aeb387864d5e7cc4e15",
-      "results/tables/ext_primary_bootstrap_ci.csv": "b529527e68388431cc146df33a1a83a458bd868f9a2122cf938632f2d51e18a5",
-      "results/tables/ext_vs_pass2_primary.csv": "f843998f88cc7ae6da381eff626a3a20e52f65bb69ac151b72f791a77bfc7d4f",
-      "results/tables/ext_sensitivity_summary_sensgap.csv": "92cc552fc7ca0f1e6c5d605823610972a68d4cae8c9e705001868eb362f580ac",
-      "results/tables/ext_sensitivity_summary_specgap.csv": "d98e96c4a13e941004bcc8118c59ee9cb1cc6ff7468a918f3f32b8ffb96cdb24",
-      "results/figures/fig_ext_sensitivity_sweep.png": "aa4e6bcabfab7f38971051cb66cb1a75e3bcc776620bce8bc25d73eab79148aa"
+      "results/tables/ext_validation_agreement.csv": "aa5a14c74d293186409b6bce0f57a217b2a945000bc472830582cbb5bc024a4c",
+      "results/tables/ext_validation_by_finding.csv": "dd56f33c80cd43dc6caa099c064eed33a2420cfb207f493f8a398a73d324cabf",
+      "results/figures/fig_ext_validation_confusion.png": "c43859d93a4beb995102b0888ca14a79a7c6628596572743f303e8968e479d89",
+      "results/tables/ext_primary_by_tier.csv": "1bf6fa516375d6cd4391805c0a98bbfc145b5366a3099c11a32e3ec233b9a8f6",
+      "results/tables/ext_primary_bootstrap_ci.csv": "23f3aaca726aae64d51bc7a0085de0b2a0d31ba6f17bac4686392996d426eaed",
+      "results/tables/ext_vs_pass2_primary.csv": "f0abeea8b57d3358ac7fb8c2bee960c498e04ef67d281d1eaaa0d16960eaaa93",
+      "results/tables/ext_sensitivity_summary_sensgap.csv": "9125d565664880b45d0ed6c06e3ae7326240a8d8b81d72b40443c243f0de2438",
+      "results/tables/ext_sensitivity_summary_specgap.csv": "abd4ecb4fa4741d53d6077d7b6e087eced590f61870c8abd33f80315cf92ad5f",
+      "results/figures/fig_ext_sensitivity_sweep.png": "86788672aae4916405bedbb625820008885b033e05a26853620a7832b5b6b33b"
     }
   }
 ]
