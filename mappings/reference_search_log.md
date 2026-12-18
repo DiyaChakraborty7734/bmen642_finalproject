@@ -38,3 +38,12 @@ from the AI-triage literature, which ranks every finding a triage system detects
 finding-to-level list and were used for the extended reference tiers (`urgency_pass2_extended_reference.csv`,
 rule in `extended_reference_rule.md`). The first comparison (notebook 03) is kept unchanged.
 Findings still without a reference tier: airspace opacity, cardiomediastinal abnormality.
+## Documentation amendment (2026-12-18)
+
+The following clarifications are recorded to accurately reflect the reference search process and final evidence coverage:
+
+- Sources 1–8 primarily focused on critical-result communication practices and included institutional policies and peer-reviewed literature. Not all sources were critical-result communication policies.
+- The original Larson et al. publication was subsequently retrieved and reviewed by the investigator. During the initial classification process, the urgency category definitions were obtained through secondary literature. Subsequent access did not result in changes to the frozen Pass 1 classifications.
+- Following the correction to the classifications extracted from Annarumma et al. and execution of the extended reference check on December 15, 2026, airspace opacity was assigned a reference urgency classification. Cardiomediastinal abnormality remained the only finding without a reference classification.
+
+The original search records are retained to preserve the chronology of the investigation. This documentation amendment does not modify the executed computational procedures, classifications or results.
